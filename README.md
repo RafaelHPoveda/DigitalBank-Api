@@ -17,7 +17,7 @@ DigitalBank-Api/
 │   ├── DigitalBank.Infrastructure/         # Persistencia: RepositoryContext, SQLite, Fluent API, BaseRepository y UnitOfWork
 │   └── DigitalBank.Api/                    # Presentación: Controladores REST, GlobalExceptionHandler (IExceptionHandler) y Scalar
 └── tests/
-    └── DigitalBank.UnitTests/              # Suite de Pruebas Unitarias con xUnit y Moq (24 pruebas)
+    └── DigitalBank.UnitTests/              # Suite de Pruebas Unitarias con xUnit y Moq (25 pruebas)
 ```
 
 ---
@@ -75,7 +75,7 @@ dotnet build DigitalBank.slnx
 dotnet test DigitalBank.slnx
 ```
 
-> Todas las 24 pruebas unitarias deben completarse con éxito (100% pass).
+> Todas las 25 pruebas unitarias deben completarse con éxito (100% pass).
 
 ### 4. Iniciar la API Web
 
